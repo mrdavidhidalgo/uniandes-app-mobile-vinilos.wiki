@@ -9,4 +9,4 @@
 | [HU04](HU_04) | Consultar la informacion detallada del artista | Como usuario visitante quiero ver el detalle de un artista para ampliar información sobre él| Cristhian|
 | [HU05](HU_05) | Consultar listado de coleccionistas | | David|
 | [HU06](HU_06) | Consultar detalle  coleccionista | | David|
-| [HU07](HU_07) | Crear Album | | Franklin|
+| [HU07](HU_07) | Crear Album | Como coleccionista quiero crear un álbum en la aplicación para administrarlo posteriormente | Franklin|
