@@ -1,7 +1,7 @@
 #### Inception
 * [Contrato de Equipo](Contrato)
 * [Listado de HU](Lista_HU)
-* [Backlog de Producto](Backlog_inicial)
+* [Backlog de Producto](backlog_de_producto)
 * [Reuniones Inception](reuniones_inception)
 
 ####  Sprint 1
