@@ -1,4 +1,4 @@
-# BACKLOG INICIAL
+# BACKLOG DE PRODUCTO
 
 
 |Identificador	| Nombre	| PHU | Tareas | Sprint |
