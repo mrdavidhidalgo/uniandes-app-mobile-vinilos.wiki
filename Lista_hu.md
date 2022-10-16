@@ -4,7 +4,7 @@
 
 |Identificador	|	Nombre	| Descripción	|Responsable|
 |------------- |--------------------|------------- |--------------------|
-| [HU01](HU_01) | Consultar catalogo albumes | | Franklin|
+| [HU01](HU_01) | Consultar catalogo albumes | Como usuario visitante quiero ver el catálogo de los albumes registrados para escoger los que mas me interesan | Franklin|
 | [HU03](HU_03) | Consultar el listado de Artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan| Cristhian|
 | [HU04](HU_04) | Consultar la informacion detallada del artista | Como usuario visitante quiero ver el detalle de un artista para ampliar información sobre él| Cristhian|
 | [HU05](HU_05) | Consultar listado de coleccionistas | | David|
