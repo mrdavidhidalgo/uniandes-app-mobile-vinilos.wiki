@@ -1,5 +1,4 @@
 # Reuniones Sprint 1
 
 ### Reunion 1
-
-https://uniandes.sharepoint.com/:v:/s/IngSWappmoviles/EfjQFbRK_6xPj39jjK3g4swBJwDAJCurpG1kUGi7KDOZhg?e=YnFd9x
+https://uniandes.sharepoint.com/:v:/s/IngSWappmoviles/Edif4_m_5fZEqRFkR91RWakBg2f_oID9KGxF1-AbG-C7OA?e=5hAXiq
