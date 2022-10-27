@@ -7,6 +7,7 @@
 
 ####  Sprint 1
 * [Backlog ](backlog_sprint1)
+* [Reuniones](reuniones_sprint1)
 
 
 ####  Sprint 2
