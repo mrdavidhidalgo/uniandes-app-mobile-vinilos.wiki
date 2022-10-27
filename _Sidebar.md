@@ -4,7 +4,7 @@
 * [Backlog de Producto](backlog_de_producto)
 * [Reuniones Inception](reuniones_inception)
 * [Diseño de UI](prototipo_interfaz)
-
+* [Retrospectiva](retro_inception)
 ####  Sprint 1
 * [Backlog ](backlog_sprint1)
 * [Reuniones](reuniones_sprint1)
