@@ -7,6 +7,7 @@
 * [Retrospectiva](retro_inception)
 ####  Sprint 1
 * [Backlog ](backlog_sprint1)
+* [Arquitectura](arquitectura_sprint1)
 * [Reuniones](reuniones_sprint1)
 * [Plan de Pruebas](plan_pruebas_sprint1)
 
