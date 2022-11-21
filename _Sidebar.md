@@ -5,10 +5,10 @@
 * [Reuniones Inception](reuniones_inception)
 * [Diseño de UI](prototipo_interfaz)
 * [Retrospectiva](retro_inception)
+
 ####  Sprint 1
 * [Historias de usuario ](backlog_sprint1)
 * [APK Sprint 1](Apk-Sprint-1)
-
 * [Arquitectura](arquitectura_sprint1)
 * [Reuniones](reuniones_sprint1)
 * [Plan de Pruebas](plan_pruebas_sprint1)
