@@ -20,6 +20,7 @@
 * [Plan de Pruebas](plan_pruebas_sprint2)
 * [Retrospectiva](retro_sprint2)
 * [Micro optimizaciones realizadas](Micro-optimizaciones-realizadas)
+* [APK Sprint 2](Apk-Sprint-2)
 * [Perfilamiento APP](Perfilamiento-app)
 * [Gráfica de velocidad de la iteración 1](Gráfica-de-velocidad-de-la-iteración-1)
 
