@@ -7,14 +7,14 @@
 * [Retrospectiva](retro_inception)
 ####  Sprint 1
 * [Backlog ](backlog_sprint1)
-* [Arquitectura](arquitectura_sprint2)
+* [Arquitectura](arquitectura_sprint1)
 * [Reuniones](reuniones_sprint1)
 * [Plan de Pruebas](plan_pruebas_sprint1)
 * [Retrospectiva](retro_sprint1)
 
 ####  Sprint 2
 * [Backlog ](backlog_sprint2)
-* [Arquitectura](arquitectura_sprint1)
+* [Arquitectura](arquitectura_sprint2)
 * [Reuniones](reuniones_sprint2)
 * [Plan de Pruebas](plan_pruebas_sprint2)
 * [Retrospectiva](retro_sprint2)
