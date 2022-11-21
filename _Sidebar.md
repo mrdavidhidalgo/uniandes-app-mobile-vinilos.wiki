@@ -19,6 +19,8 @@
 * [Plan de Pruebas](plan_pruebas_sprint2)
 * [Retrospectiva](retro_sprint2)
 * [Documentación](Entrega-semana-6)
+* [Gráfica de velocidad de la iteración 1](Gráfica-de-velocidad-de-la-iteración-1)
+
 
 ####  Sprint 3
 * [Backlog ](backlog_sprint3)
