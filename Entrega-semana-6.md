@@ -27,9 +27,28 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas 
 
 
 ### Xiaomi con API 30
+#### Antes
+![pre](https://user-images.githubusercontent.com/3289138/202962643-7c0d89bf-3807-476c-993c-e61fce01195a.png)
+![pre_red](https://user-images.githubusercontent.com/3289138/202962836-bd1da670-734e-4bfe-8a44-8db310cc9a4c.png)
+
+
+##### Después
+![post](https://user-images.githubusercontent.com/3289138/202962849-873c9bf1-e9d2-4006-ad46-af376f2b97af.png)
+
 
 ### Samsung con API 31
 
+#### Antes
+![pre](https://user-images.githubusercontent.com/3289138/202963042-cea4ecf1-6185-4ac5-b796-01e4012b93ac.png)
+![pre_red](https://user-images.githubusercontent.com/3289138/202963056-0653ef7c-7032-4d3e-a7a7-07fe580502cb.png)
 
+##### Después
+
+![post](https://user-images.githubusercontent.com/3289138/202963075-e10ea7f7-fe5c-4ef3-a5e9-160022200a6e.png)
+
+![post_red](https://user-images.githubusercontent.com/3289138/202963081-42228874-5266-49dc-b2de-6e3a0e8f061d.png)
+
+#### Hallazgos:
+Se encuentra que las micro-optimizaciones no mejoran disminuyen el uso de RAM, pero si se observa que disminuye el uso de la CPU y el uso de red, esto por las optimizaciones de cache.
 
 
