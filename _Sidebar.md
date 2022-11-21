@@ -18,6 +18,7 @@
 * [Reuniones](reuniones_sprint2)
 * [Plan de Pruebas](plan_pruebas_sprint2)
 * [Retrospectiva](retro_sprint2)
+* [Documentación](Entrega-semana-6)
 
 ####  Sprint 3
 * [Backlog ](backlog_sprint3)
