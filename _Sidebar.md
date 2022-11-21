@@ -14,7 +14,10 @@
 
 ####  Sprint 2
 * [Backlog ](backlog_sprint2)
+* [Arquitectura](arquitectura_sprint1)
 * [Reuniones](reuniones_sprint2)
+* [Plan de Pruebas](plan_pruebas_sprint2)
+* [Retrospectiva](retro_sprint2)
 
 ####  Sprint 3
 * [Backlog ](backlog_sprint3)
