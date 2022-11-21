@@ -1,8 +1,8 @@
-**Análisis de historias**
+# **Análisis de historias**
 Como parte de la estrategia que usamos para la estimación fue analizar al detalle cada una de las tareas que se debían tener en cuenta para la ejecución y cumplimiento de las historias de usuario. La definición de un checklist o subdivisión de las tareas nos permitieron tener mejor claridad sobre los ítems a completar para el cumplimiento y desarrollo de las historias de usuario. Esto implicaba tareas de revisión, ejecución, documentación, pruebas, entre otras que nos permitieron ser mas precisos a la hora de saber que implicaba completar una historia. Sin embargo, hubo una curva de aprendizaje que fue muy necesaria tomar porque el conocimiento que necesitábamos debía ser claro para lograr la implementación de las historias. Con esto, decidimos que designariamos tiempo también a dicha curva como parte del desarrollo de las historias.
 
-**Comunicación del equipo**
+# **Comunicación del equipo**
 El medio más efectivo de comunicación del equipo fue y sigue siendo Whatsapp porque nos permite una respuesta rápida por parte de cualquier integrante del equipo ante alguna duda o problema que se presente. Adicional tenemos Teams que se usa para los dailys y seguimiento de los avances como también de toda la documentación que podriamos necesitar tener consolidada como equipo.
 
-**Asignación de historias de usuario a responsables**
+# **Asignación de historias de usuario a responsables**
 Decidimos como equipo que a pesar de que somos 3 integrantes cada uno iba a tomar 1 historia para el sprint para evitar conflictos y estar enfocados en cada historia. Sin embargo, el enfoque fue que aprovechamos el potencial de cada uno en ciertos aspectos y luego de sincronización, los desarrollos salían mucho más rápido dado que el conocimiento era adquirido y compartido con los integrantes. La asignación estuvo acorde a lo que sabiamos que como equipo podíamos cumplir. Esto al final nos viene funcionando y para este sprint también nos trajo muchos beneficios.
