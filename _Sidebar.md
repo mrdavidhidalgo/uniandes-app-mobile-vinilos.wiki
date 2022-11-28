@@ -29,3 +29,12 @@
 
 ####  Sprint 3
 * [Backlog ](backlog_sprint3)
+* [Reflexión Sprint 2](Reflexión-Sprint-2)
+* [Arquitectura](arquitectura_sprint3)
+* [Reuniones](reuniones_sprint3)
+* [Plan de Pruebas](plan_pruebas_sprint3)
+* [Retrospectiva](retro_sprint3)
+* [Micro optimizaciones realizadas](Micro-optimizaciones-realizadas)
+* [APK Sprint 3](Apk-Sprint-3)
+* [Perfilamiento APP](Perfilamiento-app)
+* [Gráfica de velocidad de la iteración 2](Gráfica-de-velocidad-de-la-iteración-2)
