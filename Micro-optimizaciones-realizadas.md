@@ -15,6 +15,7 @@ Entre las micro-optimizaciones realizadas se pueden observar:
 ## Para Sprint 3 (con nuevas HU)
 
 Para el tercer sprint y las nuevas HU ejecutamos la inspección estática del código a través de Lint y encontramos 52 advertencias de Desempeño.
+
 ![imagen](https://user-images.githubusercontent.com/98839764/205480321-fe3adecc-7aee-4deb-ac63-1d6365196255.png)
 
 1. Eliminamos recursos no utilizados
