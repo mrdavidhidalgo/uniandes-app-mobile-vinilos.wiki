@@ -3,7 +3,7 @@
 A continuación se encuentra el documento con la estrategia, recursos y detalle de las pruebas realizadas hasta la iteración 3.
 
 
-### Pruebas de reconocimiento (Evidencias)
+### Pruebas de reconocimiento Aleatorias (Evidencias)
 
 * Intenta comentar un album
 
