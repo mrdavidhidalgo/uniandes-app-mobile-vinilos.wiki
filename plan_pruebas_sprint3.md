@@ -2,6 +2,9 @@
 
 A continuación se encuentra el documento con la estrategia, recursos y detalle de las pruebas realizadas hasta la iteración 3.
 
+[Plan_pruebas_sprint3.pdf](https://github.com/mrdavidhidalgo/uniandes-app-mobile-vinilos/files/10148086/Plan_pruebas_sprint3.pdf)
+
+
 
 ### Pruebas de reconocimiento Aleatorias (Evidencias)
 
