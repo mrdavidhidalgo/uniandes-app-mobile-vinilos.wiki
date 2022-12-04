@@ -40,14 +40,20 @@ https://user-images.githubusercontent.com/98839764/205478431-7397e065-64ce-4a83-
 * NIvel de API 21-25
 ![imagen](https://user-images.githubusercontent.com/98839764/205479088-88ec5f11-d78c-4c06-8842-2f2029c8500a.png)
 
+![imagen](https://user-images.githubusercontent.com/98839764/205511409-1478a49f-bd7e-4c57-bef2-52f6633b19e1.png)
+
 
 * NIvel de API 23
 ![imagen](https://user-images.githubusercontent.com/98839764/205479096-34f11e63-a0e6-43e3-beeb-2dc09e589a40.png)
+
+![imagen](https://user-images.githubusercontent.com/98839764/205511421-4f30878b-25f6-4ca1-9ac6-19e34f48c158.png)
 
 
 * NIvel de API 27
 
 ![imagen](https://user-images.githubusercontent.com/98839764/205479105-db468071-688d-4339-9c6b-7df90d9bd538.png)
+
+![imagen](https://user-images.githubusercontent.com/98839764/205511429-696e732a-a5e5-4849-b7d0-4a103b91a61f.png)
 
 
 ### Pruebas E2E y de escenarios de validación de Datos
