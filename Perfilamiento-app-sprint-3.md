@@ -21,4 +21,66 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 | ----------- | ----------- | ----------- |
 | CPU| Menor 30%| No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consulta 1 en particular |
 | RAM| 92MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consumo de energia es my bajo|
+| Energy| Light        | El consumo de energia es bajo|
+
+
+
+### Consulta de Artistas
+#### CPU
+![artista_cpu](https://user-images.githubusercontent.com/3289138/205559392-29b7b435-fefc-4969-aa8f-9bf51c970f0a.png)
+
+#### RAM
+![artista_ram](https://user-images.githubusercontent.com/3289138/205559412-b5387e46-ba10-4910-868b-554936de4b29.png)
+
+#### ENERGY
+![artista_energy](https://user-images.githubusercontent.com/3289138/205559440-de796e19-f987-4bbe-b506-4e97c866db93.png)
+
+#### Resultados
+
+| Metrica | Valor| Comentario|
+| ----------- | ----------- | ----------- |
+| CPU| Menor 20%| No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de artistas o al consulta 1 en particular |
+| RAM| 112MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es bajo|
+
+
+### Consulta de Coleccionistas
+#### CPU
+![coleccionista_cpu](https://user-images.githubusercontent.com/3289138/205559701-eb46220f-1393-420f-b4cf-e4606ec67e20.png)
+
+#### RAM
+![colccionista_ram](https://user-images.githubusercontent.com/3289138/205559711-6205f516-7a76-49a8-b0d5-0616c0bacfb3.png)
+
+
+#### ENERGY
+
+![coleccionista_energy](https://user-images.githubusercontent.com/3289138/205559734-c801ad88-b5f9-4add-b429-9ec8cbf5314d.png)
+
+#### Resultados
+
+| Metrica | Valor| Comentario|
+| ----------- | ----------- | ----------- |
+| CPU| Menor de  25%| No hace uso intensivo de la CPU, Solo consume cpu al iniciar las actividades |
+| RAM| 92MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al buscar el listado de coleccionistas|
+
+
+
+### Consulta de Premios
+#### CPU
+![premios_listar](https://user-images.githubusercontent.com/3289138/205560544-d0b02f9f-2b1a-4a88-ab08-ff2e15dc8fc9.png)
+
+#### RAM
+![premios_listar_ram](https://user-images.githubusercontent.com/3289138/205560556-c386e784-2d5b-4b9b-8c4a-f9c384bef746.png)
+
+#### ENERGY
+![premios_listar_energy](https://user-images.githubusercontent.com/3289138/205560576-77b6bfc1-43e5-405b-a6a1-bfce6b1ecaf2.png)
+
+#### Resultados
+
+| Metrica | Valor| Comentario|
+| ----------- | ----------- | ----------- |
+| CPU| Menor de 10%| No hace uso intensivo de la CPU |
+| RAM| 75MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al iniciar la actividad|
+
