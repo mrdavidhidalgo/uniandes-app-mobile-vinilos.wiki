@@ -104,4 +104,4 @@ https://user-images.githubusercontent.com/98839764/205478431-7397e065-64ce-4a83-
 ![imagen](https://user-images.githubusercontent.com/98839764/205479415-ea4abbf2-bf9c-4df8-9ee8-c6a8c3f83714.png)
 
 
-Para pruebas de Accesibilidad y perfilamiento,se encuentran en secciones independientes en la wiki.
+## Para pruebas de Accesibilidad y perfilamiento,se encuentran en secciones independientes en la wiki.
