@@ -2,8 +2,7 @@
 
 A continuación se encuentra el documento con la estrategia, recursos y detalle de las pruebas realizadas hasta la iteración 3.
 
-[Plan_pruebas_sprint3.pdf](https://github.com/mrdavidhidalgo/uniandes-app-mobile-vinilos/files/10148086/Plan_pruebas_sprint3.pdf)
-
+[Plan_pruebas_sprint3.pdf](https://github.com/mrdavidhidalgo/uniandes-app-mobile-vinilos/files/10151236/Plan_pruebas_sprint3.pdf)
 
 
 ### Pruebas de reconocimiento Aleatorias (Evidencias)
@@ -105,3 +104,4 @@ https://user-images.githubusercontent.com/98839764/205478431-7397e065-64ce-4a83-
 ![imagen](https://user-images.githubusercontent.com/98839764/205479415-ea4abbf2-bf9c-4df8-9ee8-c6a8c3f83714.png)
 
 
+Para pruebas de Accesibilidad y perfilamiento,se encuentran en secciones independientes en la wiki.
