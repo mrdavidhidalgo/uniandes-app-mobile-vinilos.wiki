@@ -23,12 +23,15 @@ Hace referencia a los listados de los diferentes elementos que manejamos dentro 
 1. Contraste del texto: Se debe aumentar la relación de contraste entre el color del fondo y de primer plano del texto del elemento. Para este caso se sugiere pasar de una relación de contraste de 2.07:1 a 4.50:1
 
 ![Contraste lista 1](https://user-images.githubusercontent.com/18683011/205553349-35bbd298-9df8-4557-b74a-5ca9bbbd186b.jpeg)
- 
 
+![JOK](https://user-images.githubusercontent.com/18683011/205555453-087e91ec-56c5-4e92-9c19-36fa569293f2.jpeg)
+ 
 ### Solución
 Se aplicaron los cambios sugeridos.
 
 ![Constraste lista solución](https://user-images.githubusercontent.com/18683011/205553367-1ef48610-a999-4f49-ac80-5663e82bd147.jpeg)
+
+![Jsimple](https://user-images.githubusercontent.com/18683011/205555417-3bc07143-fc29-4b91-b354-0358db747fb3.jpeg)
 
 ## Formularios de creación
 Para este caso, dichos formulario corresponden al creado de datos como lo son álbumes y premios.
