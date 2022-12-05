@@ -119,9 +119,9 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor de 15%| No hace uso intensivo de la CPU|
-| RAM| 83MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consumo de energia es bajo|
+| CPU| Menor de 10%| No hace uso intensivo de la CPU|
+| RAM| 161MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es muy bajo|
 
 
 ## Samsung Note 20 con API 31
@@ -139,9 +139,9 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor 30%| No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular |
-| RAM| 92MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consumo de energia es bajo|
+| CPU| Menor 10%| No hace uso intensivo de la CPU, el consume de CPU es muy bajo|
+| RAM| 161MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es muy bajo|
 
 
 
@@ -159,9 +159,9 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor 20%| No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de artistas o al consulta 1 en particular |
-| RAM| 112MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consumo de energia es bajo|
+| CPU| Menor 10%| No hace uso intensivo de la CPU, la app pocas veces usa la CPU |
+| RAM| 133MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es muy bajo|
 
 
 ### Consulta de Coleccionistas
@@ -179,9 +179,9 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor de  25%| No hace uso intensivo de la CPU, Solo consume cpu al iniciar las actividades |
-| RAM| 92MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al buscar el listado de coleccionistas|
+| CPU| Menor de 8%| No hace uso intensivo de la CPU |
+| RAM| 158MB|Utiliza poca ram la actividad|
+| Energy| Light        | El consumo de energia es muy bajo|
 
 
 
@@ -220,9 +220,9 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor de 25%| No hace uso intensivo de la CPU, solo se presentan algunos picos por debajo de 25% |
-| RAM| 105MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al iniciar la actividad|
+| CPU| Menor de 10%| No hace uso intensivo de la CPU |
+| RAM| 155MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es muy bajo|
 
 ### Crear Premio
 #### CPU
@@ -239,6 +239,6 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor de 15%| No hace uso intensivo de la CPU|
-| RAM| 83MB|Utiliza muy poca ram la actividad|
-| Energy| Light        | El consum
+| CPU| Menor de 9%| No hace uso intensivo de la CPU|
+| RAM| 137MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo es muy bajo|
