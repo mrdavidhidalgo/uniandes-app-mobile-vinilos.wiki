@@ -19,7 +19,7 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 
 | Metrica | Valor| Comentario|
 | ----------- | ----------- | ----------- |
-| CPU| Menor 30%| No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consulta 1 en particular |
+| CPU| Menor 30%| No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular |
 | RAM| 92MB|Utiliza muy poca ram la actividad|
 | Energy| Light        | El consumo de energia es bajo|
 
@@ -84,3 +84,22 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 | RAM| 75MB|Utiliza muy poca ram la actividad|
 | Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al iniciar la actividad|
 
+### Crear Album
+#### CPU
+![albumes_create_cpu](https://user-images.githubusercontent.com/3289138/205560860-0e9bb6ee-40dc-4201-96b7-fe2931a40273.png)
+
+
+#### RAM
+![albumes_create_ram](https://user-images.githubusercontent.com/3289138/205560866-399083c6-e976-4ec4-8e9c-dfb3a5d4a4e8.png)
+
+
+#### ENERGY
+![albumes_energy](https://user-images.githubusercontent.com/3289138/205560875-9ed968ae-ff66-4751-b767-fdc440a5910d.png)
+#### Resultados
+
+
+| Metrica | Valor| Comentario|
+| ----------- | ----------- | ----------- |
+| CPU| Menor de 25%| No hace uso intensivo de la CPU, solo se presentan algunos picos por debajo de 25% |
+| RAM| 105MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al iniciar la actividad|
