@@ -36,6 +36,6 @@
 * [Retrospectiva](retro_sprint3)
 * [Micro optimizaciones realizadas](Micro-optimizaciones-realizadas)
 * [APK Sprint 3](Apk-Sprint-3)
-* [Perfilamiento APP](Perfilamiento-app)
+* [Perfilamiento APP](Perfilamiento-app-sprint-3)
 * [Análisis de accesibilidad](Análisis-accesibilidad)
 * [Gráfica de velocidad de la iteración 2](Gráfica-de-velocidad-de-la-iteración-2)
