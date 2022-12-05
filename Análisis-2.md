@@ -1,0 +1,33 @@
+# Secciones
+La aplicación Vinylos actualmente con 3 secciones que se describen a continuación:
+## Encabezado
+Está formato por el título de la pantalla que se despliegue dependiendo de la navegación del usuario.
+
+![inicial](https://user-images.githubusercontent.com/18683011/205551616-a62e0f56-6e64-4763-8530-40d11d3da849.jpeg)
+
+### Hallazgos
+1. Contraste del texto: Se debe aumentar la relación de contraste entre el color del fondo y de primer plano del texto del elemento. Para este caso se sugiere pasar de una relación de contraste de 2.07:1 a 4.50:1
+
+2. En algunas pantallas la misma descripción del texto se encontraba en diferentes elementos. Fue necesario realizar el ajuste para asignar una descrición diferente a cada elemento en la misma pantalla.
+
+### Solución
+Se aplicaron los cambios sugeridos.
+![inicial](https://user-images.githubusercontent.com/18683011/205553226-9762b320-0327-4d37-b05d-5e32a59baf48.jpeg)
+
+
+## Listados
+Hace referencia a los listados de los diferentes elementos que manejamos dentro de la aplicación tales como premios, artistas, álbumes y coleccionistas. 
+
+### Hallazgos
+1. Contraste del texto: Se debe aumentar la relación de contraste entre el color del fondo y de primer plano del texto del elemento. Para este caso se sugiere pasar de una relación
+![Contraste lista 1](https://user-images.githubusercontent.com/18683011/205553349-35bbd298-9df8-4557-b74a-5ca9bbbd186b.jpeg)
+ de contraste de 2.07:1 a 4.50:1
+
+### Solución
+Se aplicaron los cambios sugeridos.
+![Constraste lista solución](https://user-images.githubusercontent.com/18683011/205553367-1ef48610-a999-4f49-ac80-5663e82bd147.jpeg)
+
+
+
+
+
