@@ -1,7 +1,7 @@
 # Secciones
 La aplicación Vinylos actualmente con varias secciones que se describen a continuación:
 ## Encabezado
-Está formato por el título de la pantalla que se despliegue dependiendo de la navegación del usuario.
+Está formado por el título de la pantalla que se despliegue dependiendo de la navegación del usuario.
 
 
 
