@@ -10,5 +10,6 @@
 
 ### Modelo de Datos
 
-![ClasesVinilos](https://user-images.githubusercontent.com/98839764/200230558-ffb258d6-d5f8-4d15-934c-11baec3e80ae.png)
+![imagen](https://user-images.githubusercontent.com/98839764/205566627-f3e1ddd5-21cd-424d-b8ea-3fac878fd1af.png)
+
 
