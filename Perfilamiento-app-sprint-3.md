@@ -103,3 +103,22 @@ En este perfilamiento se prueban las opciones de consulta de álbumes, artistas,
 | CPU| Menor de 25%| No hace uso intensivo de la CPU, solo se presentan algunos picos por debajo de 25% |
 | RAM| 105MB|Utiliza muy poca ram la actividad|
 | Energy| Light        | El consumo de energia es bajo, aunque se presento un pico medio al iniciar la actividad|
+
+### Crear Premio
+#### CPU
+![premios_crear_cpu](https://user-images.githubusercontent.com/3289138/205561364-2d32fce3-7f62-47f3-9784-5f51b237c3e1.png)
+
+#### RAM
+![premios_crear_ram](https://user-images.githubusercontent.com/3289138/205561369-f2b827d1-bca8-4c12-b729-7e284a6d0434.png)
+
+
+#### ENERGY
+![premios_crear_energy](https://user-images.githubusercontent.com/3289138/205561376-0e662e10-f04c-472e-a2fe-ba6d0e5a488e.png)
+
+#### Resultados
+
+| Metrica | Valor| Comentario|
+| ----------- | ----------- | ----------- |
+| CPU| Menor de 15%| No hace uso intensivo de la CPU|
+| RAM| 83MB|Utiliza muy poca ram la actividad|
+| Energy| Light        | El consumo de energia es bajo|
