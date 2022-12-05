@@ -46,6 +46,21 @@ Se aplicaron los cambios sugeridos.
 
 ![formulario OK](https://user-images.githubusercontent.com/18683011/205554587-7232f77e-7c97-4181-870e-4c6fde3a0e98.jpeg)
 
+## Detalles
+Son las pantallas para obtener información detallas de los ítems seleccionados tales como artista, coleccionista y álbum
+
+### Hallazgos
+1. Contraste del texto: Se debe aumentar la relación de contraste entre el color del fondo y de primer plano del texto del elemento. Para este caso se sugiere pasar de una relación de contraste de 2.07:1 a 4.50:1
+
+2. Descripciones de elementos: Hay varios elementos con la misma descripción.
+
+### Solución
+Se aplicaron los cambios sugeridos.
+
+![detalle OK](https://user-images.githubusercontent.com/18683011/205555151-e53c68df-5724-44e6-aa0e-13ee74971ad7.jpeg)
+
+
+
 
 
 
