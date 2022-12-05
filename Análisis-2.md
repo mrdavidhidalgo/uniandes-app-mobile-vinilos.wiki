@@ -1,5 +1,5 @@
 # Secciones
-La aplicación Vinylos actualmente con 3 secciones que se describen a continuación:
+La aplicación Vinylos actualmente con varias secciones que se describen a continuación:
 ## Encabezado
 Está formato por el título de la pantalla que se despliegue dependiendo de la navegación del usuario.
 
@@ -29,6 +29,22 @@ Hace referencia a los listados de los diferentes elementos que manejamos dentro 
 Se aplicaron los cambios sugeridos.
 
 ![Constraste lista solución](https://user-images.githubusercontent.com/18683011/205553367-1ef48610-a999-4f49-ac80-5663e82bd147.jpeg)
+
+## Formularios de creación
+Para este caso, dichos formulario corresponden al creado de datos como lo son álbumes y premios.
+
+### Hallazgos
+1. Contraste del texto: Se debe aumentar la relación de contraste entre el color del fondo y de primer plano del texto del elemento. Para este caso se sugiere pasar de una relación de contraste de 2.07:1 a 4.50:1
+
+2. Elementos táctil: Agrandar el elemento en el que se puede hacer click.
+
+
+![Formulario](https://user-images.githubusercontent.com/18683011/205554390-80804945-8e26-4631-960a-7a488c1659ec.jpeg)
+
+### Solución
+Se aplicaron los cambios sugeridos.
+
+![formulario OK](https://user-images.githubusercontent.com/18683011/205554587-7232f77e-7c97-4181-870e-4c6fde3a0e98.jpeg)
 
 
 
